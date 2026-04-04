@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Asteria</title>
+<title>Asteria 2026 — MMCRI</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:#fff;font-family:arial,helvetica,sans-serif;font-size:13px;color:#000;}
@@ -15,74 +15,58 @@ a:hover{color:#cc0000;}
 #page-home.active{display:flex;}
 #page-home{flex-direction:column;align-items:center;min-height:100vh;padding:0 8px;}
 
-/* ── TOP BAR WITH ASTERIA BRANDING TOP-LEFT ── */
-.home-topbar{
-  width:100%;max-width:900px;
-  display:flex;justify-content:space-between;align-items:center;
-  padding:6px 0 4px;
-  border-bottom:1px solid #ccc;
-}
-.topbar-logo{
-  font-family:'Arial Black',impact,sans-serif;
-  font-size:36px;font-weight:900;letter-spacing:-2px;
-  line-height:1;text-decoration:none;cursor:pointer;
-  user-select:none;color:#1a1a1a;
-}
+/* TOP BAR */
+.home-topbar{width:100%;max-width:900px;display:flex;justify-content:space-between;align-items:center;padding:6px 0 4px;border-bottom:1px solid #ccc;}
+.topbar-logo{font-family:'Arial Black',impact,sans-serif;font-size:36px;font-weight:900;letter-spacing:-2px;line-height:1;cursor:pointer;user-select:none;color:#1a1a1a;text-decoration:none;}
 .topbar-links{display:flex;gap:12px;font-size:11px;}
 .topbar-links a{color:#0000cc;text-decoration:underline;cursor:pointer;white-space:nowrap;}
 
-/* ── CENTER: "Classic" in Google-1999 style ── */
-.home-spacer{flex:1;max-height:60px;}
-.logo-wrap{text-align:center;margin-bottom:6px;}
-
-/* Google 1999 text — bold multicolor, no animation */
-.classic-logo{
-  font-family:'Arial Black',Georgia,'Times New Roman',serif;
-  font-size:80px;font-weight:900;
-  letter-spacing:-2px;line-height:1;
-  display:inline-block;
-  cursor:default;user-select:none;
-  filter:drop-shadow(2px 2px 0 rgba(0,0,0,0.18));
-}
-.cl-G {color:#3366cc;text-shadow:3px 3px 0 #1a3a8a;}
+/* GOOGLE LOGO */
+.home-spacer{flex:1;max-height:28px;}
+.logo-wrap{text-align:center;margin-bottom:4px;}
+.classic-logo{font-family:'Arial Black',Georgia,serif;font-size:80px;font-weight:900;letter-spacing:-2px;line-height:1;display:inline-block;cursor:default;user-select:none;filter:drop-shadow(2px 2px 0 rgba(0,0,0,0.18));}
+.cl-G{color:#3366cc;text-shadow:3px 3px 0 #1a3a8a;}
 .cl-o1{color:#cc0000;text-shadow:3px 3px 0 #7a0000;}
 .cl-o2{color:#ffcc00;text-shadow:3px 3px 0 #997a00;}
-.cl-g {color:#3366cc;text-shadow:3px 3px 0 #1a3a8a;}
-.cl-l {color:#009900;text-shadow:3px 3px 0 #005500;}
-.cl-e {color:#cc0000;text-shadow:3px 3px 0 #7a0000;}
+.cl-g{color:#3366cc;text-shadow:3px 3px 0 #1a3a8a;}
+.cl-l{color:#009900;text-shadow:3px 3px 0 #005500;}
+.cl-e{color:#cc0000;text-shadow:3px 3px 0 #7a0000;}
+.logo-subtitle{font-size:12px;color:#666;text-align:center;margin-bottom:10px;}
 
-.logo-beta-wrap{display:inline-block;position:relative;vertical-align:top;}
-.logo-beta{font-size:11px;color:#cc0000;font-style:italic;font-family:arial,sans-serif;position:absolute;top:10px;left:4px;white-space:nowrap;}
-.logo-subtitle{font-size:12px;color:#666;text-align:center;margin-bottom:18px;}
-
-/* ── SEARCH TABS + FORM ── */
+/* SEARCH */
 .search-tabs{display:flex;margin-bottom:0;}
 .search-tab{padding:4px 10px;border:1px solid #aaa;border-bottom:none;background:#ddd;color:#333;cursor:pointer;font-size:12px;font-family:arial,sans-serif;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #999;}
 .search-tab:hover{background:#c8c8c8;}
 .search-tab.active{background:#fff;border-bottom:1px solid #fff;color:#000;font-weight:bold;position:relative;z-index:1;}
 .search-form-home{display:flex;flex-direction:column;align-items:center;width:100%;max-width:500px;}
-.search-box-outer{width:100%;border-top:2px solid #9a9a9a;border-left:2px solid #9a9a9a;border-right:2px solid #fff;border-bottom:2px solid #fff;padding:16px 20px 18px;background:#fff;box-shadow:inset 1px 1px 0 #fff,2px 2px 4px rgba(0,0,0,.15);}
+.search-box-outer{width:100%;border-top:2px solid #9a9a9a;border-left:2px solid #9a9a9a;border-right:2px solid #fff;border-bottom:2px solid #fff;padding:14px 20px 16px;background:#fff;box-shadow:2px 2px 4px rgba(0,0,0,.15);}
 .search-input-wrap{width:100%;margin-bottom:10px;border-top:2px solid #7a7a7a;border-left:2px solid #7a7a7a;border-right:2px solid #dfdfdf;border-bottom:2px solid #dfdfdf;background:#fff;box-shadow:inset 2px 2px 3px rgba(0,0,0,.12);}
 .search-input-wrap:focus-within{border-top-color:#3366cc;border-left-color:#3366cc;}
 .search-input{width:100%;font-size:16px;padding:5px 8px;border:none;outline:none;font-family:arial,sans-serif;}
-.search-buttons{display:flex;gap:8px;margin-top:2px;justify-content:center;}
+.search-buttons{display:flex;gap:8px;justify-content:center;}
 .btn-1999{background:#d4d0c8;color:#000;font-size:12px;font-family:arial,sans-serif;padding:4px 16px;cursor:pointer;border-top:2px solid #fff;border-left:2px solid #fff;border-right:2px solid #808080;border-bottom:2px solid #808080;box-shadow:1px 1px 0 #404040;outline:none;}
 .btn-1999:hover{background:#c8c4bc;}
 .btn-1999:active{border-top:2px solid #808080;border-left:2px solid #808080;border-right:2px solid #fff;border-bottom:2px solid #fff;box-shadow:none;transform:translate(1px,1px);}
 
-.home-categories{margin-top:22px;text-align:center;font-size:12px;line-height:2;max-width:460px;}
+/* HOME REGISTRATION BOX */
+.home-reg-box{margin-top:14px;max-width:500px;width:100%;border:2px solid #cc0000;background:#fffde7;padding:10px 16px;text-align:center;}
+.home-reg-box h3{font-size:12px;color:#cc0000;font-weight:bold;margin-bottom:5px;}
+.home-reg-box p{font-size:11px;color:#333;margin-bottom:8px;}
+.home-reg-grid{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+
+.home-categories{margin-top:14px;text-align:center;font-size:12px;line-height:2;max-width:460px;}
 .home-categories a{margin:0 4px;}
 .home-footer{margin-top:auto;width:100%;border-top:1px solid #ccc;text-align:center;font-size:11px;color:#666;padding:8px 0 12px;}
 .home-footer a{margin:0 6px;}
 
-/* ── RESULTS PAGE ── */
+/* RESULTS */
 .results-topnav{background:#fff;border-bottom:1px solid #ccc;padding:4px 8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
-.results-logo{font-family:'Arial Black',impact,sans-serif;font-size:26px;font-weight:900;letter-spacing:-1px;line-height:1;text-decoration:none;cursor:pointer;flex-shrink:0;}
+.results-logo{font-family:'Arial Black',impact,sans-serif;font-size:26px;font-weight:900;letter-spacing:-1px;cursor:pointer;flex-shrink:0;}
 .results-search-wrap{display:flex;align-items:center;gap:4px;flex:1;}
 .results-input{font-size:14px;padding:3px 6px;border:2px solid #ccc;font-family:arial,sans-serif;width:340px;max-width:100%;outline:none;}
 .results-input:focus{border-color:#3366cc;}
 .results-tabs{background:#eee;border-bottom:1px solid #ccc;padding:0 8px;display:flex;font-size:12px;}
-.results-tab{padding:4px 12px 3px;border:1px solid transparent;border-bottom:none;color:#666;cursor:pointer;font-family:arial,sans-serif;}
+.results-tab{padding:4px 12px 3px;border:1px solid transparent;border-bottom:none;color:#666;cursor:pointer;}
 .results-tab.active{background:#fff;border-color:#ccc;border-bottom-color:#fff;color:#000;font-weight:bold;margin-bottom:-1px;}
 .results-tab:hover{color:#0000cc;}
 .results-layout{display:flex;max-width:900px;padding:6px 8px;}
@@ -110,14 +94,14 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
 .page-num{display:inline-block;margin:0 3px;font-size:14px;font-weight:bold;text-decoration:underline;color:#0000cc;cursor:pointer;}
 .page-num.current{color:#000;text-decoration:none;font-size:18px;}
 .results-footer{border-top:1px solid #ccc;padding:8px;text-align:center;font-size:11px;color:#666;margin-top:10px;}
-.results-footer a{margin:0 5px;font-size:11px;cursor:pointer;}
+.results-footer a{margin:0 5px;font-size:11px;}
 
-/* ── INNER PAGES ── */
+/* INNER PAGES */
 .inner-topnav{background:#fff;border-bottom:2px solid #3366cc;padding:4px 12px;display:flex;align-items:center;gap:12px;font-size:11px;}
 .inner-logo{font-family:'Arial Black',impact,sans-serif;font-size:22px;font-weight:900;letter-spacing:-1px;cursor:pointer;}
 .inner-breadcrumb{color:#666;font-size:11px;}
 .inner-breadcrumb a{color:#0000cc;}
-.inner-body{max-width:780px;padding:14px 16px;}
+.inner-body{max-width:820px;padding:14px 16px;}
 .inner-page-title{font-family:'Arial Black',impact,sans-serif;font-size:20px;border-bottom:2px solid #3366cc;padding-bottom:4px;margin-bottom:10px;}
 .inner-meta{font-size:11px;color:#666;margin-bottom:12px;}
 .inner-section{margin-bottom:18px;}
@@ -134,39 +118,53 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
 .inner-form-group textarea{resize:vertical;min-height:80px;}
 .inner-submit{background:#d4d0c8;border-top:2px solid #fff;border-left:2px solid #fff;border-right:2px solid #808080;border-bottom:2px solid #808080;box-shadow:1px 1px 0 #404040;padding:4px 16px;font-size:12px;font-family:arial,sans-serif;cursor:pointer;}
 .inner-submit:hover{background:#c8c4bc;}
-.inner-submit:active{border-top:2px solid #808080;border-left:2px solid #808080;border-right:2px solid #fff;border-bottom:2px solid #fff;box-shadow:none;transform:translate(1px,1px);}
 .inner-back{font-size:11px;color:#666;margin-bottom:8px;}
 .inner-back a{color:#0000cc;}
 .tag-box{display:inline-block;background:#fffde7;border:1px solid #ffcc00;font-size:11px;padding:2px 8px;margin:2px 4px 2px 0;color:#333;}
 .notice-box{background:#fffde7;border:1px solid #ffcc00;padding:8px 12px;font-size:12px;margin-bottom:12px;}
 .green-box{background:#f0fff0;border:1px solid #009900;padding:8px 12px;font-size:12px;margin-bottom:12px;}
-.vtg-gallery{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
-.vtg-thumb{width:120px;height:90px;background:#ddd;border:2px solid #999;display:flex;align-items:center;justify-content:center;font-size:28px;cursor:pointer;flex-direction:column;gap:4px;}
-.vtg-thumb:hover{border-color:#3366cc;}
-.vtg-thumb span{font-size:10px;color:#555;}
-.org-team-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:14px;}
-.org-team-table th{background:#3366cc;color:#fff;padding:5px 10px;text-align:left;font-weight:bold;}
-.org-team-table td{padding:5px 10px;border-bottom:1px solid #ddd;vertical-align:middle;}
-.org-team-table tr:hover td{background:#f0f4ff;}
-.org-team-table a{color:#0000cc;font-size:11px;}
-.insta-badge{display:inline-block;background:#f5f0ff;border:1px solid #cc99ff;border-radius:2px;font-size:10px;padding:1px 5px;color:#551a8b;cursor:pointer;text-decoration:none;}
+.insta-badge{display:inline-block;background:#f5f0ff;border:1px solid #cc99ff;border-radius:2px;font-size:10px;padding:1px 5px;color:#551a8b;text-decoration:none;}
 .insta-badge:hover{background:#eedeff;}
+
+/* EVENT CARDS (Registration page) */
+.reg-section-title{font-size:14px;font-weight:bold;font-family:'Arial Black',sans-serif;color:#3366cc;border-bottom:2px solid #3366cc;padding-bottom:4px;margin:18px 0 6px;}
+.reg-cat-label{font-size:11px;font-weight:bold;background:#3366cc;color:#fff;display:inline-block;padding:2px 8px;margin:10px 0 6px;}
+.reg-pts-note{font-size:10px;color:#009900;font-weight:bold;margin-left:8px;}
+.event-card{display:flex;align-items:center;gap:10px;border:1px solid #ddd;padding:7px 10px;margin-bottom:5px;background:#fff;}
+.event-card:hover{background:#f5f8ff;}
+.event-img{width:44px;height:44px;border:1px solid #ccc;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;background:#f5f5f5;}
+.event-info{flex:1;min-width:0;}
+.event-name{font-size:12px;font-weight:bold;color:#cc0000;}
+.event-sub{font-size:10px;color:#666;font-style:italic;}
+.event-pts{font-size:10px;color:#009900;font-weight:bold;}
+.apply-btn{background:#d4d0c8;color:#000;font-size:11px;padding:3px 10px;cursor:pointer;border-top:2px solid #fff;border-left:2px solid #fff;border-right:2px solid #808080;border-bottom:2px solid #808080;box-shadow:1px 1px 0 #404040;text-decoration:none;white-space:nowrap;flex-shrink:0;display:inline-block;}
+.apply-btn:hover{background:#c8c4bc;color:#000;}
+.apply-btn:active{border-top:2px solid #808080;border-left:2px solid #808080;border-right:2px solid #fff;border-bottom:2px solid #fff;box-shadow:none;}
+
+/* SPORTS EVENT CARDS */
+.sport-card{border:1px solid #ccc;padding:10px;margin-bottom:8px;display:flex;gap:12px;align-items:flex-start;background:#fff;}
+.sport-card:hover{background:#f0f4ff;}
+.sport-badge{width:52px;height:52px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:26px;background:#eee;border:1px solid #ccc;}
+.sport-name{font-size:13px;font-weight:bold;color:#3366cc;}
+.sport-type{font-size:10px;color:#cc0000;font-weight:bold;text-transform:uppercase;}
+.sport-desc{font-size:11px;color:#444;line-height:1.5;margin-top:3px;}
+.sport-pts{font-size:10px;color:#009900;font-weight:bold;margin-top:3px;}
+
+/* CREATORS */
 .creator-grid{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0;}
 .creator-card{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;text-decoration:none;}
 .creator-card:hover .creator-avatar{border-color:#cc0000;box-shadow:0 0 0 2px #ffcccc;}
 .creator-avatar{width:80px;height:80px;border-radius:50%;border:3px solid #3366cc;background:#dde4f5;display:flex;align-items:center;justify-content:center;font-size:36px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
-.creator-label{font-size:11px;color:#333;font-family:arial,sans-serif;text-align:center;}
+.creator-label{font-size:11px;color:#333;text-align:center;}
 .creator-insta{font-size:10px;color:#cc0000;font-style:italic;}
 </style>
 </head>
 <body>
 
-<!-- ══════════════════ HOME PAGE ══════════════════ -->
+<!-- ══════════════ HOME ══════════════ -->
 <div id="page-home" class="page active">
-
-  <!-- TOP BAR: Asteria branding LEFT, nav links RIGHT -->
   <div class="home-topbar">
-    <span class="topbar-logo" onclick="goHome()" title="Asteria Home">Asteria</span>
+    <span class="topbar-logo" onclick="goHome()">Asteria</span>
     <div class="topbar-links">
       <a onclick="openPage('about-us')">About Us</a>
       <a onclick="openPage('registration')">Registration</a>
@@ -177,7 +175,6 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
 
   <div class="home-spacer"></div>
 
-  <!-- CENTER LOGO: "Classic" in Google-1999 style -->
   <div class="logo-wrap">
     <span style="display:inline-block;position:relative;">
       <span class="classic-logo">
@@ -187,7 +184,7 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
     </span>
   </div>
 
-  <div class="logo-subtitle">Festival of Celebration and Fun 🪅 &mdash; June 2026</div>
+  <div class="logo-subtitle">Festival of Celebration and Fun 🪅 &mdash; MMCRI 2026</div>
 
   <div class="search-tabs">
     <span class="search-tab active" onclick="showTab(this,'about us')">About Us</span>
@@ -205,6 +202,16 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
         <button class="btn-1999" onclick="doSearch()">Asteria Search</button>
         <button class="btn-1999" onclick="doSearchQuery('about us')">I'm Feeling Cultural</button>
       </div>
+    </div>
+  </div>
+
+  <!-- REGISTRATION SECTION -->
+  <div class="home-reg-box">
+    <h3>📋 Register for Asteria 2026 — MMCRI</h3>
+    <p>Browse and register for Cultural Events or Sports (Yaakai). Registration links will be updated soon.</p>
+    <div class="home-reg-grid">
+      <button class="btn-1999" onclick="openPage('registration')" style="border-color:#cc0000 #7a0000 #7a0000 #cc0000;color:#cc0000;font-weight:bold;">Cultural Events →</button>
+      <button class="btn-1999" onclick="openPage('yaakai')">Sports (Yaakai) →</button>
     </div>
   </div>
 
@@ -228,7 +235,7 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   </div>
 </div>
 
-<!-- ══════════════════ RESULTS PAGE ══════════════════ -->
+<!-- ══════════════ RESULTS ══════════════ -->
 <div id="page-results" class="page">
   <div class="results-topnav">
     <span class="results-logo" onclick="goHome()">
@@ -253,20 +260,15 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   <div class="results-layout">
     <div class="results-main">
       <div class="results-stats" id="results-stats">
-        Searched Asteria for <b id="query-display"></b> &mdash;
-        Results <b>1&ndash;10</b> of about <b id="result-count">0</b>.
-        Search took <b>0.14</b> seconds.
+        Searched Asteria for <b id="query-display"></b> &mdash; Results <b>1&ndash;10</b> of about <b id="result-count">0</b>. Search took <b>0.14</b> seconds.
       </div>
       <div id="results-list"></div>
       <div class="results-pagination">
         <div style="margin-bottom:4px;font-size:11px;color:#666;">Result page:</div>
         <span style="font-family:'Arial Black',sans-serif;font-size:18px;color:#3366cc;">A</span><span style="font-family:'Arial Black',sans-serif;font-size:18px;color:#cc0000;">S</span>
         <span class="page-num current">1</span>
-        <span class="page-num" onclick="goToExternalPage(2)">2</span>
-        <span class="page-num" onclick="goToExternalPage(3)">3</span>
-        <span class="page-num" onclick="goToExternalPage(4)">4</span>
-        <span class="page-num" onclick="goToExternalPage(5)">5</span>
-        &nbsp;<a style="font-size:12px;cursor:pointer;" onclick="goToExternalPage(2)">Next &gt;</a>
+        <span class="page-num">2</span><span class="page-num">3</span><span class="page-num">4</span><span class="page-num">5</span>
+        &nbsp;<a style="font-size:12px;">Next &gt;</a>
       </div>
     </div>
     <div class="results-sidebar">
@@ -274,8 +276,8 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
         <div class="sponsored-title">Sponsored Links</div>
         <div class="sidebar-body">
           <a onclick="openPage('registration')"><b>Register for Asteria 2026</b></a>
-          <p>Secure your spot at the Festival of Celebration and Fun 🪅. June 2026, Madha Medical College.</p>
-          <span style="font-size:10px;color:#009900">www.asteria.org/register</span>
+          <p>Secure your spot at the Festival of Celebration and Fun 🪅. MMCRI, 2026.</p>
+          <span style="font-size:10px;color:#009900">www.asteria.mmcri/register</span>
         </div>
       </div>
       <div class="sidebar-box">
@@ -283,11 +285,11 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
         <div class="sidebar-body">
           <a onclick="openPage('about-us')">About Us</a>
           <a onclick="openPage('registration')">Registration</a>
-          <a onclick="openPage('yaakai')">Yaakai</a>
+          <a onclick="openPage('yaakai')">Yaakai (Sports)</a>
           <a onclick="openPage('organisers')">Organisers</a>
           <hr style="border:none;border-top:1px solid #ccc;margin:4px 0;">
-          <p><b>Dates:</b> June 2026</p>
           <p><b>Venue:</b> Madha Medical College &amp; Research Institute</p>
+          <p><b>Dates:</b> 2026 (TBA)</p>
         </div>
       </div>
       <div class="sidebar-box">
@@ -304,14 +306,13 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   <div class="results-footer">
     <a onclick="goHome()">Asteria Home</a>
     <a href="#">Advertise with Us</a>
-    <a href="#">Business Solutions</a>
     <a href="#">&copy;2026</a>
     &nbsp;&nbsp;
     <a href="#">Privacy Policy</a> &nbsp;-&nbsp; <a href="#">Terms of Use</a>
   </div>
 </div>
 
-<!-- ══════════════════ ABOUT US ══════════════════ -->
+<!-- ══════════════ ABOUT US ══════════════ -->
 <div id="page-about-us" class="page">
   <div class="inner-topnav">
     <span class="inner-logo" onclick="goHome()">
@@ -322,132 +323,144 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   <div class="inner-body">
     <div class="inner-back">&laquo; <a onclick="doSearchQuery('about us')">Back to search results</a></div>
     <div class="inner-page-title">About Asteria — Culturals of Hope and Joy 🪅</div>
-    <div class="inner-meta">www.asteria.org/about &nbsp;&mdash;&nbsp; Last updated: January 2026 &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
-    <div class="notice-box">&#9733; <b>Welcome to Asteria 2026</b> — our fourth annual celebration of student talent and college culture. June 2026, Madha Medical College &amp; Research Institute.</div>
+    <div class="inner-meta">www.asteria.mmcri/about &nbsp;&mdash;&nbsp; Madha Medical College &amp; Research Institute &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
+    <div class="notice-box">&#9733; <b>Welcome to Asteria 2026</b> — our annual celebration of student talent and college culture at Madha Medical College &amp; Research Institute. Presented by the Ryzentronz batch.</div>
+    <div class="inner-section">
+      <h3>Our Story</h3>
+      <p>The Ryzentronz of MMCRI takes immense pride and heartfelt happiness in presenting <b>Asteria</b>. What once began as <i>Maghizchi</i> — a soulful spark ignited by the spirited Zeozanthurianz — was reborn in brilliance and vision by the trailblazing Zeustallions, who named it <b>Asteria</b> — a constellation of culture, creativity, and camaraderie.</p>
+      <p>The luminous path was then graced by the bold and boundless Intrepid batch, who carried the torch higher with fierce passion and flair. Now, taking forward this rich legacy with reverence to the past and radiance in our hearts, Ryzentronz rise to craft the next chapter of this cosmic saga.</p>
+    </div>
     <div class="inner-section">
       <h3>Our Mission</h3>
-      <p>Asteria is an annual cultural festival where medicos show their talents in Music, Dance, Arts, Poetry, Sports and other Extra Curricular Activities. Founded 2022. Now in its fourth year.</p>
-      <p>Every edition is curated around a single guiding question: <i>"What does it mean to belong to a culture?"</i> This year's theme is <b>Roots &amp; Routes</b> — exploring how heritage travels, transforms, and survives across generations.</p>
+      <p>Asteria is an annual cultural festival where medicos showcase their talents in Music, Dance, Arts, Poetry, Sports and Extra Curricular Activities. We believe culturals are one of the most important, engaging &amp; entertaining events in a college — where students show their talent and ideas.</p>
+      <p>A new feature this year: <b>"The Culturals Overall Trophy"</b> — awarded to the batch that bags the most points across all events.</p>
     </div>
     <div class="inner-section">
       <h3>History</h3>
-      <p>From Magizchi to Asteria.... from house wise sports events to batch wise sports events...... from 10+ overall competitive events to 50+ events.......</p>
-      <p>Now in its fourth year, Asteria has grown into the premier celebration of student talent at Madha Medical College and Research Institute.</p>
+      <p>From <i>Magizchi</i> to <i>Asteria</i>... from house-wise sports events to batch-wise sports events... from 10+ overall competitive events to 50+ events. Asteria has grown into the premier celebration of student talent at MMCRI, bringing together students from all batches in a spirit of friendly competition and creative expression.</p>
+    </div>
+    <div class="inner-section">
+      <h3>Points System</h3>
+      <table class="inner-table">
+        <tr><th>Category</th><th>Winner</th><th>Runner-up</th></tr>
+        <tr><td><b>Cultural — Major Events</b></td><td>30 pts</td><td>20 pts</td></tr>
+        <tr><td><b>Cultural — Minor Events</b></td><td>20 pts</td><td>15 pts</td></tr>
+        <tr><td><b>Cultural — Online Events</b></td><td>15 pts</td><td>10 pts</td></tr>
+        <tr><td><b>Sports (Yaakai) — Major Events</b></td><td>25 pts</td><td>15 pts</td></tr>
+        <tr><td><b>Sports (Yaakai) — Minor Events</b></td><td>15 pts</td><td>10 pts</td></tr>
+      </table>
+      <p style="font-size:11px;color:#666;">For inter-batch teams, points are equally split among all participating batches.</p>
     </div>
     <div class="inner-section">
       <h3>Key Facts</h3>
       <table class="inner-table">
-        <tr><th>Founded</th><th>Location</th><th>Annual Events</th><th>Batches Represented</th></tr>
-        <tr><td>2022</td><td>MMCRI, Chennai</td><td>50+</td><td>All Batches</td></tr>
+        <tr><th>Started as</th><th>Location</th><th>Events</th><th>Participants</th></tr>
+        <tr><td>Maghizchi</td><td>MMCRI, Chennai</td><td>50+</td><td>All Batches</td></tr>
       </table>
     </div>
     <div class="inner-section">
       <h3>What We Celebrate</h3>
       <p>
-        <span class="tag-box">Music</span><span class="tag-box">Dance</span><span class="tag-box">Arts &amp; Crafts</span>
-        <span class="tag-box">Poetry</span><span class="tag-box">Sports</span><span class="tag-box">Drama &amp; Skit</span>
-        <span class="tag-box">Extra Curricular Activities</span>
+        <span class="tag-box">🎵 Music</span><span class="tag-box">💃 Dance</span><span class="tag-box">🎨 Arts &amp; Crafts</span>
+        <span class="tag-box">✍️ Poetry</span><span class="tag-box">⚽ Sports</span><span class="tag-box">🎭 Drama &amp; Skit</span>
+        <span class="tag-box">📷 Photography</span><span class="tag-box">🎬 Film</span><span class="tag-box">🎮 Online Gaming</span>
       </p>
     </div>
     <div class="inner-section">
       <h3>See Also</h3>
-      <p><a onclick="openPage('yaakai')">Yaakai — The Cultural Programme</a> &middot; <a onclick="openPage('organisers')">Meet the Organisers</a> &middot; <a onclick="openPage('registration')">Register for 2026</a></p>
+      <p>
+        <a onclick="openPage('yaakai')">Yaakai — Sports Programme</a> &middot;
+        <a onclick="openPage('organisers')">Meet the Organisers</a> &middot;
+        <a onclick="openPage('registration')">Register for 2026</a>
+      </p>
     </div>
   </div>
 </div>
 
-<!-- ══════════════════ REGISTRATION ══════════════════ -->
+<!-- ══════════════ REGISTRATION (ALL EVENTS) ══════════════ -->
 <div id="page-registration" class="page">
   <div class="inner-topnav">
     <span class="inner-logo" onclick="goHome()">
       <span style="color:#3366cc">A</span><span style="color:#cc0000">s</span><span style="color:#ffcc00">t</span><span style="color:#3366cc">e</span><span style="color:#009900">r</span><span style="color:#cc0000">i</span><span style="color:#3366cc">a</span>
     </span>
-    <span class="inner-breadcrumb"><a onclick="goHome()">Home</a> &gt; <a onclick="doSearchQuery('registration')">Registration</a> &gt; Register Now</span>
+    <span class="inner-breadcrumb"><a onclick="goHome()">Home</a> &gt; Registration &gt; All Events</span>
   </div>
   <div class="inner-body">
-    <div class="inner-back">&laquo; <a onclick="doSearchQuery('registration')">Back to search results</a></div>
-    <div class="inner-page-title">Registration — Asteria 2026</div>
-    <div class="inner-meta">www.asteria.org/register &nbsp;&mdash;&nbsp; Registrations open until March 25, 2026</div>
-    <div class="green-box">&#10003; Online registration is now open. Early bird pricing ends <b>February 28, 2026</b>.</div>
-    <div class="inner-section">
-      <h3>Pass Options</h3>
-      <table class="inner-table">
-        <tr><th>Pass Type</th><th>Price</th><th>Includes</th><th>Availability</th></tr>
-        <tr><td><b>Day Pass</b></td><td>$45</td><td>All screenings &amp; gallery for 1 day</td><td>Available</td></tr>
-        <tr><td><b>Full Festival</b></td><td>$110</td><td>All 7 days, opening &amp; closing gala</td><td>Available</td></tr>
-        <tr><td><b>Patron Pass</b></td><td>$220</td><td>Full festival + VIP lounge, signed poster, director Q&amp;A</td><td>Limited</td></tr>
-        <tr><td><b>Press Pass</b></td><td>Free</td><td>Full access + press room (accreditation required)</td><td>Apply below</td></tr>
-      </table>
-    </div>
-    <div class="inner-section">
-      <h3>Register Online</h3>
-      <div class="inner-form-group"><label>Full Name *</label><input type="text" placeholder="e.g. Jean Renoir"/></div>
-      <div class="inner-form-group"><label>Email Address *</label><input type="email" placeholder="you@example.com"/></div>
-      <div class="inner-form-group"><label>Select Pass *</label>
-        <select><option>-- Choose a pass --</option><option>Day Pass — $45</option><option>Full Festival Pass — $110</option><option>Patron Pass — $220</option><option>Press Accreditation (Free)</option></select>
-      </div>
-      <div class="inner-form-group"><label>Country</label><input type="text" placeholder="India"/></div>
-      <div class="inner-form-group"><label>Special Requirements / Notes</label><textarea placeholder="Dietary needs, accessibility requirements, etc."></textarea></div>
-      <button class="inner-submit" onclick="alert('Thank you! Your registration has been received. A confirmation email will follow.')">Submit Registration</button>
-    </div>
-    <div class="inner-section">
+    <div class="inner-back">&laquo; <a onclick="goHome()">Back to Home</a></div>
+    <div class="inner-page-title">Registration — All Events, Asteria 2026</div>
+    <div class="inner-meta">www.asteria.mmcri/register &nbsp;&mdash;&nbsp; Madha Medical College &amp; Research Institute</div>
+    <div class="green-box">&#10003; Click <b>Apply</b> on any event to register. Registration links will be activated soon. Stay tuned!</div>
+
+    <!-- CULTURAL EVENTS -->
+    <div class="reg-section-title">🎭 Cultural Events — Asteria</div>
+
+    <div class="reg-cat-label">MAJOR EVENTS <span class="reg-pts-note">Winner: 30 pts &nbsp;|&nbsp; Runner: 20 pts</span></div>
+    <div id="cultural-major"></div>
+
+    <div class="reg-cat-label">MINOR EVENTS <span class="reg-pts-note">Winner: 20 pts &nbsp;|&nbsp; Runner: 15 pts</span></div>
+    <div id="cultural-minor"></div>
+
+    <div class="reg-cat-label">ONLINE EVENTS <span class="reg-pts-note">Winner: 15 pts &nbsp;|&nbsp; Runner: 10 pts</span></div>
+    <div id="cultural-online"></div>
+
+    <!-- SPORTS EVENTS -->
+    <div class="reg-section-title">🏆 Sports Events — Yaakai</div>
+
+    <div class="reg-cat-label">MAJOR SPORTS EVENTS <span class="reg-pts-note">Winner: 25 pts &nbsp;|&nbsp; Runner: 15 pts</span></div>
+    <div id="sports-major"></div>
+
+    <div class="reg-cat-label">MINOR SPORTS EVENTS <span class="reg-pts-note">Winner: 15 pts &nbsp;|&nbsp; Runner: 10 pts</span></div>
+    <div id="sports-minor"></div>
+
+    <div class="inner-section" style="margin-top:20px;">
       <h3>See Also</h3>
-      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('yaakai')">Yaakai Programme</a> &middot; <a onclick="openPage('organisers')">Contact Organisers</a></p>
+      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('yaakai')">Yaakai Sports Programme</a> &middot; <a onclick="openPage('organisers')">Contact Organisers</a></p>
     </div>
   </div>
 </div>
 
-<!-- ══════════════════ YAAKAI ══════════════════ -->
+<!-- ══════════════ YAAKAI (SPORTS) ══════════════ -->
 <div id="page-yaakai" class="page">
   <div class="inner-topnav">
     <span class="inner-logo" onclick="goHome()">
       <span style="color:#3366cc">A</span><span style="color:#cc0000">s</span><span style="color:#ffcc00">t</span><span style="color:#3366cc">e</span><span style="color:#009900">r</span><span style="color:#cc0000">i</span><span style="color:#3366cc">a</span>
     </span>
-    <span class="inner-breadcrumb"><a onclick="goHome()">Home</a> &gt; <a onclick="doSearchQuery('yaakai')">Yaakai</a> &gt; Cultural Programme</span>
+    <span class="inner-breadcrumb"><a onclick="goHome()">Home</a> &gt; <a onclick="doSearchQuery('yaakai')">Yaakai</a> &gt; Sports Programme</span>
   </div>
   <div class="inner-body">
     <div class="inner-back">&laquo; <a onclick="doSearchQuery('yaakai')">Back to search results</a></div>
-    <div class="inner-page-title">Yaakai — The Cultural Heart of Asteria</div>
-    <div class="inner-meta">www.asteria.org/yaakai &nbsp;&mdash;&nbsp; Programme updated: June 2026 &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
-    <div class="notice-box"><b>Yaakai</b> (யாக்கை) — meaning "body" or "vessel" in Tamil — is the living cultural programme at the core of Asteria.</div>
+    <div class="inner-page-title">Yaakai — The Sports Heart of Asteria</div>
+    <div class="inner-meta">www.asteria.mmcri/yaakai &nbsp;&mdash;&nbsp; MMCRI &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
+    <div class="notice-box"><b>Yaakai</b> — presented by Ryzentronz of MMCRI. A celebration of sportsmanship, teamwork, and competitive spirit. This sports event traces its roots back to <i>Magilchi</i>, first organized by the Zeozanthurianz batch, reimagined as Yaakai by the Zuestallions, and now proudly carried forward by Ryzentronz.</div>
+
     <div class="inner-section">
-      <h3>About Yaakai</h3>
-      <p>Yaakai is a curated strand within Asteria that centres the voices, stories, and art forms of Tamil culture alongside broader South Asian and diasporic traditions.</p>
-      <p>The 2026 Yaakai programme features over 20 events across 7 days, including world premieres, archival screenings, live performances, and panel discussions.</p>
-    </div>
-    <div class="inner-section">
-      <h3>2026 Programme Highlights</h3>
+      <h3>Point Allocation</h3>
       <table class="inner-table">
-        <tr><th>Date</th><th>Event</th><th>Type</th><th>Venue</th></tr>
-        <tr><td>June (TBD)</td><td>Yaakai Opening: Kolam of Light</td><td>Performance</td><td>Grand Hall</td></tr>
-        <tr><td>June (TBD)</td><td>Shadows of the Kaveri — World Premiere</td><td>Film</td><td>Screen One</td></tr>
-        <tr><td>June (TBD)</td><td>Carnatic Fusion Night</td><td>Music</td><td>Courtyard Stage</td></tr>
-        <tr><td>June (TBD)</td><td>Tamil Cinema Retrospective: 1960s–1980s</td><td>Film</td><td>Screen Two</td></tr>
-        <tr><td>June (TBD)</td><td>Bharatanatyam: New Vocabularies</td><td>Dance</td><td>Main Stage</td></tr>
-        <tr><td>June (TBD)</td><td>Oral Histories Panel: Memory &amp; Migration</td><td>Talk</td><td>Library Hall</td></tr>
-        <tr><td>June (TBD)</td><td>Photography: The Tamil Diaspora 1970–2010</td><td>Exhibition</td><td>East Wing</td></tr>
-        <tr><td>June (TBD)</td><td>Yaakai Closing Ceremony &amp; Awards</td><td>Gala</td><td>Grand Hall</td></tr>
+        <tr><th>Category</th><th>Winner</th><th>Runner-up</th></tr>
+        <tr><td>Major Events</td><td>25 pts</td><td>15 pts</td></tr>
+        <tr><td>Minor Events</td><td>15 pts</td><td>10 pts</td></tr>
+        <tr><td>Fitness / Track / Field</td><td colspan="2" style="color:#666;">See individual event rules</td></tr>
       </table>
     </div>
+
     <div class="inner-section">
-      <h3>Gallery — Past Editions</h3>
-      <div class="vtg-gallery">
-        <div class="vtg-thumb">🎭<span>Kolam 2024</span></div>
-        <div class="vtg-thumb">📽️<span>Screening</span></div>
-        <div class="vtg-thumb">🥁<span>Carnatic</span></div>
-        <div class="vtg-thumb">💃<span>Bharatanatyam</span></div>
-        <div class="vtg-thumb">🖼️<span>Exhibition</span></div>
-        <div class="vtg-thumb">🎙️<span>Panel 2023</span></div>
-      </div>
+      <h3>⚡ Major Sports Events</h3>
+      <div id="yaakai-major-cards"></div>
     </div>
+
+    <div class="inner-section">
+      <h3>🏅 Minor Sports Events</h3>
+      <div id="yaakai-minor-cards"></div>
+    </div>
+
     <div class="inner-section">
       <h3>See Also</h3>
-      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('registration')">Register for 2026</a> &middot; <a onclick="openPage('organisers')">Meet the Curators</a></p>
+      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('registration')">Register for Events</a> &middot; <a onclick="openPage('organisers')">Meet the Organisers</a></p>
     </div>
   </div>
 </div>
 
-<!-- ══════════════════ ORGANISERS ══════════════════ -->
+<!-- ══════════════ ORGANISERS ══════════════ -->
 <div id="page-organisers" class="page">
   <div class="inner-topnav">
     <span class="inner-logo" onclick="goHome()">
@@ -458,38 +471,52 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   <div class="inner-body">
     <div class="inner-back">&laquo; <a onclick="doSearchQuery('organisers')">Back to search results</a></div>
     <div class="inner-page-title">Organisers — The Asteria Team</div>
-    <div class="inner-meta">www.asteria.org/team &nbsp;&mdash;&nbsp; Updated: May 2026 &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
+    <div class="inner-meta">www.asteria.mmcri/team &nbsp;&mdash;&nbsp; MMCRI &nbsp;&mdash;&nbsp; <span style="color:#009900">Cached</span></div>
     <div class="inner-section">
-      <h3>Festival Leadership</h3>
-      <table class="org-team-table">
-        <tr><th>#</th><th>Name</th><th>Position</th><th>Instagram</th></tr>
-        <tr><td>1</td><td><b>Felix Hanniel Franklin</b></td><td><span style="color:#cc0000;">Cultural Rep</span></td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>2</td><td><b>Grace Angel</b></td><td><span style="color:#cc0000;">Cultural Rep</span></td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>3</td><td>Priya Selvam</td><td>Festival Director</td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>4</td><td>Marc Lefebvre</td><td>Head of Programming</td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>5</td><td>Anitha Krishnan</td><td>Head of Yaakai</td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>6</td><td>Julien Moreau</td><td>Head of Exhibitions</td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
-        <tr><td>7</td><td>Fatima Al-Hassan</td><td>Head of Partnerships</td><td><a class="insta-badge" href="#" target="_blank">@— (add link)</a></td></tr>
+      <h3>Faculty &amp; Management</h3>
+      <table class="inner-table">
+        <tr><th>Role</th><th>Name</th></tr>
+        <tr><td>Managing Director</td><td>Dr. S. Madan Kumar M.D.</td></tr>
+        <tr><td>Managing Director</td><td>Dr. J. Raghav M.D., D.M.</td></tr>
+        <tr><td>Vice Chairperson</td><td>Dr. P. Josephin Rosy M.D., MRCOG.</td></tr>
+        <tr><td>Vice Chairperson</td><td>Dr. P. Roselin M.D.</td></tr>
+        <tr><td>Dean</td><td>Dr. D. Sridhara Narayanan M.S.</td></tr>
+        <tr><td>Medical Superintendent</td><td>Dr. T. Swaminathan M.S. FICS</td></tr>
+        <tr><td>Vice Principal</td><td>Dr. L. Raghavan M.D., D.A., MBA.</td></tr>
+        <tr><td>Organizing Secretary</td><td>DR. Prem Kumar M.D.(DVL) &amp; DR. S. Prem Kumar M.D.</td></tr>
       </table>
+    </div>
+    <div class="inner-section">
+      <h3>Student Leadership — Ryzentronz</h3>
+      <table class="inner-table">
+        <tr><th>Role</th><th>Name</th><th>Instagram</th></tr>
+        <tr><td>Cultural Secretary</td><td>Kevin Jeffrey A</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+        <tr><td>Cultural Secretary</td><td>Gracy Selva</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+        <tr><td>Sports Secretary</td><td>Sarathi K</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+        <tr><td>Sports Secretary</td><td>Merwin</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+        <tr><td>Class Representative</td><td>Sai Siva Kumar</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+        <tr><td>Class Representative</td><td>Hannah Aishwarya</td><td><a class="insta-badge" href="#" target="_blank">Add link</a></td></tr>
+      </table>
+      <p style="font-size:11px;color:#666;">&#9432; Replace <code>href="#"</code> with each person's Instagram profile URL directly in the HTML.</p>
     </div>
     <div class="inner-section">
       <h3>Contact the Team</h3>
       <div class="inner-form-group"><label>Your Name *</label><input type="text" placeholder="Full name"/></div>
       <div class="inner-form-group"><label>Email *</label><input type="email" placeholder="you@example.com"/></div>
       <div class="inner-form-group"><label>Enquiry Type</label>
-        <select><option>General enquiry</option><option>Press &amp; accreditation</option><option>Sponsorship</option><option>Film submission</option><option>Volunteering</option></select>
+        <select><option>General enquiry</option><option>Press &amp; accreditation</option><option>Sponsorship</option><option>Event queries</option><option>Volunteering</option></select>
       </div>
       <div class="inner-form-group"><label>Message *</label><textarea placeholder="How can we help?"></textarea></div>
       <button class="inner-submit" onclick="alert('Message sent! The Asteria team will respond within 3 working days.')">Send Message</button>
     </div>
     <div class="inner-section">
       <h3>See Also</h3>
-      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('yaakai')">Yaakai Programme</a> &middot; <a onclick="openPage('registration')">Register for 2026</a></p>
+      <p><a onclick="openPage('about-us')">About Asteria</a> &middot; <a onclick="openPage('yaakai')">Yaakai Sports</a> &middot; <a onclick="openPage('registration')">Register for 2026</a></p>
     </div>
   </div>
 </div>
 
-<!-- ══════════════════ CREATORS ══════════════════ -->
+<!-- ══════════════ CREATORS ══════════════ -->
 <div id="page-creators" class="page">
   <div class="inner-topnav">
     <span class="inner-logo" onclick="goHome()">
@@ -500,7 +527,7 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
   <div class="inner-body">
     <div class="inner-back">&laquo; <a onclick="goHome()">Back to Home</a></div>
     <div class="inner-page-title">Creators — The Minds Behind Asteria 2k26</div>
-    <div class="inner-meta">www.asteria.org/creators &nbsp;&mdash;&nbsp; 2026</div>
+    <div class="inner-meta">www.asteria.mmcri/creators &nbsp;&mdash;&nbsp; 2026</div>
     <div class="notice-box">&#9996; The creative team who built this experience. Tap any profile to visit their Instagram.</div>
     <div class="inner-section">
       <h3>Meet the Creators</h3>
@@ -530,7 +557,7 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
           <div class="creator-insta">📸 @ezhil_aj_003</div>
         </div>
       </div>
-      <p style="font-size:11px;color:#666;margin-top:6px;">&#128274; Profiles are anonymous — tap to connect on Instagram.</p>
+      <p style="font-size:11px;color:#666;margin-top:6px;">&#128274; Tap to connect on Instagram.</p>
     </div>
     <div class="inner-section">
       <h3>See Also</h3>
@@ -540,37 +567,162 @@ hr.retro{border:none;border-top:1px solid #ccc;margin:6px 0;}
 </div>
 
 <script>
-const EXTERNAL_PAGE_LINKS={2:'YOUR_LINK_FOR_PAGE_2_HERE',3:'YOUR_LINK_FOR_PAGE_3_HERE',4:'YOUR_LINK_FOR_PAGE_4_HERE',5:'YOUR_LINK_FOR_PAGE_5_HERE'};
-function goToExternalPage(n){const u=EXTERNAL_PAGE_LINKS[n];if(u&&!u.startsWith('YOUR'))window.open(u,'_blank');else alert('Page '+n+' link not configured yet.');}
+// ─── APPLY LINK — Update this when you have the link ───
+const APPLY_LINK = '#'; // Replace with your Google Form or registration link
 
-const PAGES_DATA={
+// ─── CULTURAL MAJOR EVENTS ───────────────────────────
+const CULTURAL_MAJOR = [
+  {icon:'🎤',name:'Sangeetha Swarangal',sub:'Solo Singing — songs of any genre & language, 5 min limit'},
+  {icon:'🎵',name:'இரண்டு இனிசை',sub:'Duet Singing — any language/genre, 5 min limit, prelims may be held'},
+  {icon:'🎸',name:'Yazhisai',sub:'Solo Instrumental — any genre, all instruments allowed, 5 min'},
+  {icon:'💃',name:'Resonance',sub:'Solo Dance — any language, 4 min, freestyle'},
+  {icon:'🕺',name:'Sync and Swing',sub:'Group Dance — 5–15 participants, 5–10 min, freestyle'},
+  {icon:'🎬',name:'The Healing Frame',sub:'Short Film — 9–12 min, MMCRI students/staff only, any theme'},
+  {icon:'😂',name:'Movie Spoof',sub:'Scene Stealers — 8–16 participants, 8 min, any movie/series'},
+  {icon:'🥁',name:'Riff Rampage',sub:'Battle of Bands — max 10 members, 7 min performance'},
+  {icon:'👗',name:'Slay the Stage',sub:'Theme Parade — solo/duo/team, costumes: Fantasy, Cinema, Violence Against Doctors theme'},
+  {icon:'📺',name:'Channel Surfing',sub:'Skit/Performance — channel list announced 1 hr before, max 2 ads'},
+  {icon:'🎭',name:'Burlesque',sub:'Mimicry Contest — 6 min, individual, any genre, Tamil/English'},
+  {icon:'🎙️',name:'அசத்து போவது யாரு',sub:'Stand-up Comedy — 5–6 min, individual, any genre'},
+  {icon:'🎶',name:'Adaptunes',sub:'Dance Adaptation — 3 min, spontaneous adaptation to surprise tracks'},
+  {icon:'🔄',name:'Replica',sub:'Dance Replication — 5–6 min, recreate iconic Indian movie songs'},
+];
+
+// ─── CULTURAL MINOR EVENTS ───────────────────────────
+const CULTURAL_MINOR = [
+  {icon:'📷',name:'Tales in Stillness',sub:'Photography — themes: Soundless Stories, Navarasa, Long Exposure, Minimalism'},
+  {icon:'📱',name:'Reel it Feel it',sub:'Reel Contest — any content theme, 1 entry per participant'},
+  {icon:'✍️',name:'கவி போ மா',sub:'Tamil Poetry — 8–20 lines, theme: Screen Stories (திரை பேசும் கதை)'},
+  {icon:'📜',name:'Battle of the Ballads',sub:'English Poetry — 8–16 lines, topics: Villain Monologue / Ink & Affection / Weight of Silence'},
+  {icon:'🖥️',name:'Pixel Palette',sub:'Digital Art — open genre, Photoshop/Procreate etc., 1 entry/person'},
+  {icon:'🎨',name:'Sketch Your Pulse',sub:'Art Contest — any theme, special prize for cinema theme, any form of painting'},
+  {icon:'😂',name:'The Meme Blockbuster',sub:'Meme Contest — open theme, photo or video meme (up to 1 min)'},
+  {icon:'🖼️',name:'Frame it like a Star',sub:'Movie Frame Recreation — recreate any movie/series frame'},
+  {icon:'🎬',name:"Réprise De L'action",sub:'Scene Recreation — 2 min max, Indian cinema & web series theme'},
+  {icon:'📢',name:'Razzmatazz',sub:'Ad Making — advertise any product/brand/idea, 1 entry/participant'},
+  {icon:'👕',name:'Threads of Expression',sub:'T-Shirt Design — theme: College Life, Memories, Dark Humor, Memes'},
+  {icon:'🍽️',name:'No Flame! Just Gourmet Game',sub:'Cooking Without Fire — 3 members, 45 min, max 3 dishes'},
+  {icon:'🗺️',name:'Mystery Dash',sub:'Treasure Hunt — 3 members/team, clue-based, rules revealed on spot'},
+  {icon:'🍕',name:'Feast to Victory',sub:'Eat-O-Mania — food provided, 7 levels in finals, 60 min duration'},
+  {icon:'🌺',name:'Rangoli',sub:'Art at your feet — 3 members, 1 hr, 4×4 ft space, themes: Cinema / Nature / Fantasy'},
+  {icon:'♻️',name:'Upcycle Utopia',sub:'Art from Waste — 2 members, 45 min, waste materials only'},
+  {icon:'💅',name:'நகங்களின் மொழி',sub:'Nail Art — 2/team (model + contestant), 1 hr, themes: Cinema / Summer Blooms / Candy Crush'},
+  {icon:'🌿',name:'Mehendi Melange',sub:'Mehendi Contest — 2/team, 45 min, theme: The Royal Bride'},
+  {icon:'🖌️',name:'Sketch Spective',sub:'Live Art — 60 min, themes: Cinema Through the Ages / Crossover Universe / Behind the Steth'},
+  {icon:'🎯',name:'தமிழில் சரவெடி',sub:'Tamil Word Game — dumb charades + word challenge, 2-person teams'},
+  {icon:'📖',name:'Pick a Word',sub:'Story Recital — jar of words, build a story in 2 min, Tamil/English'},
+  {icon:'🎤',name:'Props and Oops',sub:'Block and Tackle — speak for/against given topic, 3–5 min, individual'},
+  {icon:'🎨',name:'Thiraimugam',sub:'Face Painting — 2/team, 45 min, themes: Cinema / Mythos & Morphs / Optical Oracle'},
+  {icon:'🍎',name:'பழசி திரை',sub:'Fruit & Vegetable Carving — 2/team, 40 min, own materials'},
+  {icon:'💄',name:'The Blushing Bride',sub:'Bridal Makeup — 2/team (artist + model), 90 min, Traditional or Modern'},
+  {icon:'✏️',name:'The Scribble Studio',sub:'Creative Writing — 40 min, topic given on spot, Tamil/English'},
+  {icon:'❓',name:'C² — Cine Quiz x Connexion',sub:'Cine Quiz — 3 members/team, multiple rounds, top 6 to finals'},
+  {icon:'💬',name:'Opinions Gone Wild',sub:'Fun Debate — 3+ members, pool-based powers, lighthearted topic'},
+  {icon:'🎉',name:'Titanic 2 : This time it flies',sub:'Fun Games — 3 members, games revealed on spot, no brain required!'},
+  {icon:'🎌',name:'Otaku IQ',sub:'Anime Quiz — 3 members/team, pen-and-paper + buzzer rounds'},
+];
+
+// ─── CULTURAL ONLINE EVENTS ──────────────────────────
+const CULTURAL_ONLINE = [
+  {icon:'📷',name:'Photography (Online)',sub:'Submit entries digitally — themes: Soundless Stories, Navarasa, Minimalism'},
+  {icon:'📱',name:'Reel Contest (Online)',sub:'Submit your reel via email/WhatsApp to coordinators'},
+  {icon:'✍️',name:'Tamil Poetry (Online)',sub:'Submit 8–20 line poem in document format'},
+  {icon:'📜',name:'English Poetry (Online)',sub:'Submit poem (8–16 lines) via WhatsApp in document format'},
+  {icon:'🖥️',name:'Digital Art (Online)',sub:'Submit digital artwork in JPEG format with name, year, insta ID'},
+  {icon:'😂',name:'Meme Contest (Online)',sub:'Submit photo/video meme (1 min max) via WhatsApp'},
+  {icon:'🖼️',name:'Movie Frame Recreation (Online)',sub:'Submit recreated frame + reference via WhatsApp/email'},
+];
+
+// ─── SPORTS MAJOR ─────────────────────────────────────
+const SPORTS_MAJOR = [
+  {icon:'⚽',name:'Futsal',type:'Major Event',desc:'Fast-paced indoor football — 5 players/side, unlimited substitutes. League format, match format 7-1-7. Standard futsal rules apply.',pts:'Winner: 25 pts | Runner: 15 pts'},
+  {icon:'🏏',name:'Cricket',type:'Major Event',desc:'6 overs/innings, league format, max 2 teams/batch, 11+3 players, tennis ball. Super Over for ties. Standard cricket rules apply.',pts:'Winner: 25 pts | Runner: 15 pts'},
+  {icon:'🏐',name:'Volleyball',type:'Major Event',desc:'League format, 2 teams/batch, max 9+3 players. League: 30 pts (1 set). Finals: best of 3 sets. Service rotation enforced.',pts:'Winner: 25 pts | Runner: 15 pts'},
+  {icon:'🏀',name:'Basketball',type:'Major Event',desc:'1 team/batch, max 10 players, 4-minute quarters, standard FIBA rules. Referees decision is final.',pts:'Winner: 25 pts | Runner: 15 pts'},
+  {icon:'🏃',name:'Kho Kho',type:'Major Event',desc:'12 players/team (9+3 subs), 6 min chasing + 6 min defending + 3 min interval. Standard Kho Kho rules apply.',pts:'Winner: 25 pts | Runner: 15 pts'},
+  {icon:'🤾',name:'Throwball',type:'Major Event',desc:'1 team/batch (Boys: 9+3; Girls: max 7+2), league format, 30 pts/set. Finals: best of 3 sets. Standard rules apply.',pts:'Winner: 25 pts | Runner: 15 pts'},
+];
+
+// ─── SPORTS MINOR ─────────────────────────────────────
+const SPORTS_MINOR = [
+  {icon:'🏸',name:'Badminton',type:'Minor Event — Doubles',desc:'Knockout format, 2 players/team, no entry limit per batch. Up to QF: 21 pts (1 set). SF & Final: 21 pts, 3 sets. Mavis 350 shuttlecock.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'♟️',name:'Chess',type:'Minor Event',desc:'Double Round Robin olympiad format, 6 players/team (5 play per match). Colors alternated fairly. Tie-break: head-to-head blitz.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'🎯',name:'Carrom',type:'Minor Event',desc:'League format (best of 3 sets, Pool A & B), 2 teams/batch. Prelims-knockouts if more than 2 teams per batch. Referee decision is final.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'🏓',name:'Table Tennis',type:'Minor Event — Singles',desc:'League-based, singles match. Best of 3 games, each game to 11 points. Players bring own racquets. Referee decision is final.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'💪',name:'Fitness',type:'Minor Event',desc:'Push-ups (60s), Pull-ups (no time limit), Squats (2 min). Max 100 pts each — total 300 pts. Proper form required.',pts:'1st: 15 pts | 2nd: 10 pts | 3rd: 5 pts'},
+  {icon:'🏃',name:'Track Events',type:'Minor Event',desc:"Men's: 100m, 200m, 400m, 800m, 1600m, 4×100m relay. Women's: 100m, 200m, 4×100m relay. Athletes may enter multiple events.",pts:'1st: 15 pts | 2nd: 10 pts | 3rd: 5 pts'},
+  {icon:'🥊',name:'Field Events',type:'Minor Event',desc:'Shot Put & Long Jump. Athletes may participate in any number of events. Rules announced before the event.',pts:'1st: 15 pts | 2nd: 10 pts | 3rd: 5 pts'},
+  {icon:'🎮',name:'Online Gaming — BGMI',type:'Minor Event',desc:'2 teams/batch, 4+1 players. 6 matches on Erangel, Nusa, Sanhok, Vikendi. Kill: 1pt, Placement points up to 7. TPP mode only.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'🔫',name:'Online Gaming — COD',type:'Minor Event',desc:'2 teams/batch, 5 players. 4 multiplayer rounds: TDM, Domination, Hardpoint, Search & Destroy. Top 4 to semis.',pts:'Winner: 15 pts | Runner: 10 pts'},
+  {icon:'🔥',name:'Online Gaming — Free Fire',type:'Minor Event',desc:'2 teams/batch, 4 players/team. Stage 1: Battle Royale group stage. Stage 2: Batch playoffs. Stage 3: Clash Squad semi-final & final.',pts:'Winner: 15 pts | Runner: 10 pts'},
+];
+
+// ─── RENDER FUNCTIONS ─────────────────────────────────
+function makeEventCard(e) {
+  return `<div class="event-card">
+    <div class="event-img">${e.icon}</div>
+    <div class="event-info">
+      <div class="event-name">${e.name}</div>
+      <div class="event-sub">${e.sub}</div>
+    </div>
+    <a class="apply-btn" href="${APPLY_LINK}" target="_blank">Apply</a>
+  </div>`;
+}
+
+function makeSportCard(e) {
+  return `<div class="sport-card">
+    <div class="sport-badge">${e.icon}</div>
+    <div style="flex:1;">
+      <div class="sport-name">${e.name}</div>
+      <div class="sport-type">${e.type}</div>
+      <div class="sport-desc">${e.desc}</div>
+      <div class="sport-pts">${e.pts}</div>
+    </div>
+    <a class="apply-btn" href="${APPLY_LINK}" target="_blank">Apply</a>
+  </div>`;
+}
+
+function renderAll() {
+  document.getElementById('cultural-major').innerHTML = CULTURAL_MAJOR.map(makeEventCard).join('');
+  document.getElementById('cultural-minor').innerHTML = CULTURAL_MINOR.map(makeEventCard).join('');
+  document.getElementById('cultural-online').innerHTML = CULTURAL_ONLINE.map(makeEventCard).join('');
+  document.getElementById('sports-major').innerHTML = SPORTS_MAJOR.map(makeEventCard).join('');
+  document.getElementById('sports-minor').innerHTML = SPORTS_MINOR.map(makeEventCard).join('');
+  document.getElementById('yaakai-major-cards').innerHTML = SPORTS_MAJOR.map(makeSportCard).join('');
+  document.getElementById('yaakai-minor-cards').innerHTML = SPORTS_MINOR.map(makeSportCard).join('');
+}
+renderAll();
+
+// ─── SEARCH DATA ──────────────────────────────────────
+const PAGES_DATA = {
   'about us':[
-    {title:'About Asteria — Culturals of Hope and Joy',url:'www.asteria.org/about',desc:'The official about page for Asteria where medicos show their talents in Music, Dance, Arts, Poetry, Sports and other Extra Curricular Activities. Founded 2022. Now its fourth year.',page:'about-us',cached:true},
-    {title:'Asteria 2026 — Roots &amp; Routes',url:'www.asteria.org/2026',desc:'This year\'s culturals theme is set to be RETRO style ....the reason which ur seeing this webpage....click link to see more surprises.',page:'about-us',cached:true},
-    {title:'History of Asteria — From 2022 to Today',url:'www.asteria.org/about/history',desc:'From Magizchi to Asteria....from house wise sports events to batch wise sports events......from 10+ overall competitive events to 50+events.......',page:'about-us',cached:false},
-    {title:'Asteria Mission Statement — Cultural Values',url:'www.asteria.org/about/mission',desc:'We believe and have experienced that culturals in a college is one of the most important, engaging &amp; entertaining .....where students show their talent and ideas....',page:'about-us',cached:true}
+    {title:'About Asteria — Culturals of Hope and Joy',url:'www.asteria.mmcri/about',desc:'Annual cultural festival at MMCRI where medicos showcase talents in Music, Dance, Arts, Poetry, Sports and Extra Curricular Activities. Presented by Ryzentronz.',page:'about-us',cached:true},
+    {title:'Asteria 2026 — MMCRI Cultural Festival',url:'www.asteria.mmcri/2026',desc:'This year\'s culturals theme — RETRO style. The reason you\'re seeing this webpage! Click to see more surprises.',page:'about-us',cached:true},
+    {title:'History of Asteria — From Maghizchi to Today',url:'www.asteria.mmcri/about/history',desc:'From Magizchi to Asteria... from house-wise sports events to batch-wise sports events... from 10+ competitive events to 50+ events.',page:'about-us',cached:false},
+    {title:'Points System — How Winners are Decided',url:'www.asteria.mmcri/about/points',desc:'Major Events: 30/20 pts. Minor Events: 20/15 pts. Online Events: 15/10 pts. The batch with the highest total wins the Culturals Overall Trophy.',page:'about-us',cached:true},
   ],
   'registration':[
-    {title:'Register for Asteria 2026 — Tickets &amp; Passes',url:'www.asteria.org/register',desc:'Day Pass $45 · Full Festival $110 · Patron Pass $220 · Press (Free). Online registration now open.',page:'registration',cached:true},
-    {title:'Asteria Pass Comparison — What\'s Included?',url:'www.asteria.org/register/passes',desc:'Detailed comparison of all Asteria 2026 passes. Patron Pass holders receive VIP lounge access, director Q&A priority seating, signed festival poster.',page:'registration',cached:true},
-    {title:'Press Accreditation — Asteria 2026',url:'www.asteria.org/register/press',desc:'Journalists, photographers, and filmmakers may apply for a complimentary press pass. Includes full festival access, press room, and interview facilitation.',page:'registration',cached:false},
-    {title:'Group Bookings — Schools &amp; Cultural Institutions',url:'www.asteria.org/register/groups',desc:'Special group rates available for schools, universities, and cultural organisations. Groups of 10+ receive a 25% discount.',page:'registration',cached:true}
+    {title:'Register for Asteria 2026 — All Events',url:'www.asteria.mmcri/register',desc:'Browse and register for 40+ cultural and sports events. Major, Minor, Online and Yaakai Sports events listed with Apply buttons.',page:'registration',cached:true},
+    {title:'Cultural Events — Major & Minor',url:'www.asteria.mmcri/register/cultural',desc:'Singing, Dance, Drama, Art, Film, Poetry, Debate, Comedy, and more. Major: 30/20 pts. Minor: 20/15 pts. Online: 15/10 pts.',page:'registration',cached:true},
+    {title:'Sports Events — Yaakai 2026',url:'www.asteria.mmcri/register/sports',desc:'Futsal, Cricket, Volleyball, Basketball, Kho Kho, Throwball (Major). Badminton, Chess, Carrom, TT, Fitness, Track, Field, Online Gaming (Minor).',page:'registration',cached:false},
+    {title:'Online Events — Submit from Home',url:'www.asteria.mmcri/register/online',desc:'Photography, Reel Contest, Tamil/English Poetry, Digital Art, Meme Contest, Movie Frame Recreation — submit entries digitally.',page:'registration',cached:true},
   ],
   'yaakai':[
-    {title:'Yaakai — The Cultural Programme at Asteria',url:'www.asteria.org/yaakai',desc:'Yaakai (யாக்கை) is the living cultural heart of Asteria. Presenting Tamil cinema, Carnatic music, Bharatanatyam dance, oral history, and diasporic arts.',page:'yaakai',cached:true},
-    {title:'Yaakai 2026 Programme — Full Schedule',url:'www.asteria.org/yaakai/programme',desc:'8 days of events: Opening Kolam of Light, Shadows of the Kaveri World Premiere, Carnatic Fusion Night, Tamil Cinema Retrospective, Bharatanatyam: New Vocabularies.',page:'yaakai',cached:true},
-    {title:'Yaakai Gallery — Past Editions Archive',url:'www.asteria.org/yaakai/gallery',desc:'Browse photographs, film stills, and documentation from Yaakai editions 2018–2024.',page:'yaakai',cached:true},
-    {title:'Tamil Cinema Retrospective — Asteria/Yaakai',url:'www.asteria.org/yaakai/retrospective',desc:'A curated retrospective of Tamil cinema from the 1960s through the 1980s, featuring restored prints of landmark works.',page:'yaakai',cached:false}
+    {title:'Yaakai — Sports Programme at Asteria',url:'www.asteria.mmcri/yaakai',desc:'Yaakai is the sports heart of Asteria. A celebration of sportsmanship, teamwork, and competitive spirit across 14 sports events.',page:'yaakai',cached:true},
+    {title:'Yaakai Major Sports — Futsal, Cricket, Volleyball & More',url:'www.asteria.mmcri/yaakai/major',desc:'Major sports events: Futsal, Cricket, Volleyball, Basketball, Kho Kho, Throwball. Winner: 25 pts | Runner: 15 pts each.',page:'yaakai',cached:true},
+    {title:'Yaakai Minor Sports — Badminton, Chess, Online Gaming',url:'www.asteria.mmcri/yaakai/minor',desc:'Minor events: Badminton, Chess, Carrom, Table Tennis, Fitness, Track & Field Events, BGMI, COD, Free Fire.',page:'yaakai',cached:false},
+    {title:'Points Allocation — Yaakai 2026',url:'www.asteria.mmcri/yaakai/points',desc:'Major: Winner 25 pts, Runner 15 pts. Minor: Winner 15 pts, Runner 10 pts. Fitness/Track/Field events have special point structures.',page:'yaakai',cached:true},
   ],
   'organisers':[
-    {title:'Asteria Organisers — Meet the Team',url:'www.asteria.org/team',desc:'The Asteria team: Priya Selvam (Festival Director), Marc Lefebvre (Head of Film Programming), Anitha Krishnan (Head of Yaakai), Julien Moreau, Fatima Al-Hassan.',page:'organisers',cached:true},
-    {title:'Priya Selvam — Festival Director, Asteria',url:'www.asteria.org/team/priya-selvam',desc:'Filmmaker and cultural producer. Co-founder of Asteria in 2022. Priya\'s vision shapes every edition of the festival — from theme selection to closing gala.',page:'organisers',cached:true},
-    {title:'Contact the Asteria Team',url:'www.asteria.org/contact',desc:'General: hello@asteria.org · Press: press@asteria.org · Venue: Madha Medical College and Research Institute, Chennai.',page:'organisers',cached:true},
-    {title:'Volunteer with Asteria 2026',url:'www.asteria.org/volunteer',desc:'Join the Asteria volunteer programme. We need 150 volunteers across venue management, guest services, technical support, and community outreach.',page:'organisers',cached:false}
-  ]
+    {title:'Organisers — The Asteria & Yaakai Team',url:'www.asteria.mmcri/team',desc:'Faculty leadership, student cultural secretaries, sports secretaries, class representatives and hostel representatives of MMCRI Ryzentronz.',page:'organisers',cached:true},
+    {title:'Faculty Leadership — MMCRI',url:'www.asteria.mmcri/team/faculty',desc:'Managing Directors, Vice Chairpersons, Dean, Medical Superintendent, Vice Principal and Organizing Secretaries of MMCRI.',page:'organisers',cached:true},
+    {title:'Contact the Asteria Team',url:'www.asteria.mmcri/contact',desc:'Reach the Asteria organizing team for general enquiries, sponsorship, event queries, press accreditation, and volunteering.',page:'organisers',cached:true},
+    {title:'Volunteer with Asteria 2026',url:'www.asteria.mmcri/volunteer',desc:'Join the Asteria volunteer programme. Contact the organizers via the team page for details on how to get involved.',page:'organisers',cached:false},
+  ],
 };
 PAGES_DATA['all']=[...PAGES_DATA['about us'],...PAGES_DATA['registration'],...PAGES_DATA['yaakai'],...PAGES_DATA['organisers']];
 
+// ─── NAVIGATION ───────────────────────────────────────
 function goHome(){showPage('home');document.getElementById('home-query').value='';}
 function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const el=document.getElementById('page-'+id);if(el)el.classList.add('active');window.scrollTo(0,0);}
 function openPage(id){showPage(id);}
@@ -578,6 +730,7 @@ function showTab(el,q){document.querySelectorAll('.search-tab').forEach(t=>t.cla
 function doSearch(){const q=document.getElementById('home-query').value.trim()||'about us';doSearchQuery(q);}
 function doSearchFromResults(){const q=document.getElementById('results-query').value.trim();if(q)doSearchQuery(q);}
 function doSearchQuery(q){renderResults(q);}
+
 function renderResults(query){
   showPage('results');
   document.getElementById('results-query').value=query;
@@ -586,16 +739,16 @@ function renderResults(query){
   let key='all';
   if(qL.includes('about'))key='about us';
   else if(qL.includes('regist'))key='registration';
-  else if(qL.includes('yaakai'))key='yaakai';
+  else if(qL.includes('yaakai')||qL.includes('sport'))key='yaakai';
   else if(qL.includes('organis')||qL.includes('team'))key='organisers';
   const res=PAGES_DATA[key]||PAGES_DATA['all'];
   document.getElementById('result-count').textContent=(res.length*28+14).toLocaleString();
   const tabMap={'about us':'About Us','registration':'Registration','yaakai':'Yaakai','organisers':'Organisers','all':'Directory'};
   document.getElementById('rtab-active').textContent=tabMap[key]||'About Us';
-  const list=document.getElementById('results-list');list.innerHTML='';
-  const hd=document.createElement('div');hd.className='result-section-head';
-  const headMap={'about us':'✦ About the Festival','registration':'✦ Registration & Tickets','yaakai':'✦ Yaakai Cultural Programme','organisers':'✦ Organisers & Team','all':'✦ All Asteria Pages'};
-  hd.textContent=headMap[key]||'';list.appendChild(hd);
+  const list=document.getElementById('results-list');
+  list.innerHTML='';
+  const headMap={'about us':'✦ About the Festival','registration':'✦ Registration & Events','yaakai':'✦ Yaakai Sports Programme','organisers':'✦ Organisers & Team','all':'✦ All Asteria Pages'};
+  const hd=document.createElement('div');hd.className='result-section-head';hd.textContent=headMap[key]||'';list.appendChild(hd);
   res.forEach((p,i)=>{
     const d=document.createElement('div');d.className='result-item';
     const v=i<2?'<span class="visited-badge">visited</span>':'';
