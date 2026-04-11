@@ -1128,15 +1128,6 @@ function downloadSite(){
 renderGrids();
 renderRegLists();
 
-// Add download button to footer
-window.addEventListener('DOMContentLoaded',()=>{
-  const footer=document.querySelector('.home-footer');
-  if(footer){
-    const btn=document.createElement('div');
-    btn.style.cssText='margin-top:10px;';
-    btn.innerHTML='<button onclick="downloadSite()" style="background:#1a1a1a;color:#fff;border:none;padding:8px 20px;font-size:12px;font-family:arial,sans-serif;cursor:pointer;letter-spacing:.04em;">⬇ Download as HTML File</button>';
-    footer.appendChild(btn);
-  }
 });
 </script>
 </body>
